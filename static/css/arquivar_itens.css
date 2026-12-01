@@ -65,3 +65,28 @@ html::-webkit-scrollbar {
     transform: translateY(-1px);
     box-shadow: 0 3px 8px rgba(224, 60, 62, 0.28);
 }
+
+/* ==========================================================================
+   RESPONSIVIDADE ADICIONADA
+   ========================================================================== */
+
+@media (max-width: 480px) {
+    .itens-card .card-botoes-acao {
+        padding: 0 12px 12px !important;
+        gap: 6px !important;
+    }
+
+    .itens-card .card-botoes-acao .btn-editar-card,
+    .itens-card .card-botoes-acao .btn-excluir-card {
+        font-size: 0.72rem !important;
+        padding: 6px 8px !important;
+        min-height: 36px !important;
+    }
+}
+
+@media (max-width: 340px) {
+    /* Em telas extremamente pequenas, empilha os botões para evitar cortes */
+    .itens-card .card-botoes-acao {
+        grid-template-columns: 1fr !important;
+    }
+}
