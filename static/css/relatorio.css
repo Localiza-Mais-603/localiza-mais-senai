@@ -1,3 +1,28 @@
+/* PROTEGE OS ÍCONES DO FONT AWESOME */
+i.fa,
+i.fas,
+i.far,
+i.fab,
+i.fa-solid,
+i.fa-regular,
+i.fa-brands,
+.fa-solid,
+.fa-regular,
+.fa-brands {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+    font-style: normal;
+}
+
+.fa-solid,
+.fas {
+    font-weight: 900 !important;
+}
+
+.fa-regular,
+.far {
+    font-weight: 400 !important;
+}
+
 body.escuro,
 html.escuro body {
     background-color: #121212 !important;
