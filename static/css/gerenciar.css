@@ -114,9 +114,9 @@ html::-webkit-scrollbar {
     justify-content: center;
     gap: 9px;
     padding: 10px 17px;
-    background: #0b4a7d;
+    background: #024873;
     color: #ffffff;
-    border: 1px solid #0b4a7d;
+    border: 1px solid #024873;
     border-radius: 5px;
     font-size: 13px;
     font-weight: 600;
@@ -125,7 +125,7 @@ html::-webkit-scrollbar {
 }
 
 .btn-novo-coord:hover {
-    background: #08375e;
+    background: #02385a;
     color: #ffffff;
     transform: translateY(-1px);
 }
@@ -181,7 +181,7 @@ html::-webkit-scrollbar {
 }
 
 .edicao-header h2 {
-    color: #0b4a7d;
+    color: #024873;
     font-size: 19px;
     font-weight: 600;
     margin-bottom: 7px;
@@ -236,8 +236,8 @@ html::-webkit-scrollbar {
 }
 
 .card-edicao .form-control:focus {
-    border-color: #0b4a7d;
-    box-shadow: 0 0 0 3px rgba(11, 74, 125, .10);
+    border-color: #E87A24;
+    box-shadow: 0 0 0 3px rgba(232, 122, 36, 0.12);
 }
 
 .card-edicao .form-control:disabled {
@@ -282,13 +282,13 @@ html::-webkit-scrollbar {
 }
 
 .btn-salvar {
-    background: #0b4a7d;
+    background: #024873;
     color: #ffffff;
-    border: 1px solid #0b4a7d;
+    border: 1px solid #024873;
 }
 
 .btn-salvar:hover {
-    background: #08375e;
+    background: #02385a;
 }
 
 
@@ -332,7 +332,7 @@ html::-webkit-scrollbar {
     align-items: center;
     gap: 5px;
     background: #f1f4f6;
-    color: #0b4a7d;
+    color: #024873;
     padding: 8px 13px;
     border-radius: 5px;
     font-size: 12px;
@@ -430,13 +430,13 @@ html::-webkit-scrollbar {
     min-width: 42px;
     border-radius: 50%;
     background: #edf2f6;
-    color: #0b4a7d;
+    color: #024873;
     font-size: 16px;
 }
 
 .coord-name {
     display: block;
-    color: #0b4a7d;
+    color: #024873;
     font-size: 14px;
     font-weight: 600;
     margin-bottom: 4px;
@@ -462,7 +462,7 @@ html::-webkit-scrollbar {
 .badge-proprio {
     display: inline-block;
     background: #eaf2f9;
-    color: #0b4a7d;
+    color: #024873;
     padding: 4px 8px;
     border-radius: 4px;
     font-size: 10px;
@@ -502,10 +502,10 @@ html::-webkit-scrollbar {
     justify-content: center;
     gap: 6px;
     padding: 8px 12px;
-    border: 1px solid #0b4a7d;
+    border: 1px solid #024873;
     border-radius: 5px;
     background: #ffffff;
-    color: #0b4a7d;
+    color: #024873;
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
@@ -513,7 +513,7 @@ html::-webkit-scrollbar {
 }
 
 .btn-editar-coor:hover {
-    background: #0b4a7d;
+    background: #024873;
     color: #ffffff;
 }
 
@@ -528,9 +528,9 @@ html::-webkit-scrollbar {
     justify-content: center;
     gap: 6px;
     padding: 8px 12px;
-    border: 1px solid #dc3545;
+    border: 1px solid #e03c3e;
     border-radius: 5px;
-    background: #dc3545;
+    background: #e03c3e;
     color: #ffffff;
     font-size: 12px;
     font-weight: 600;
@@ -539,8 +539,8 @@ html::-webkit-scrollbar {
 }
 
 .btn-remover-coor:hover {
-    background: #b91c1c;
-    border-color: #b91c1c;
+    background: #c52e30;
+    border-color: #c52e30;
 }
 
 
@@ -586,12 +586,12 @@ html::-webkit-scrollbar {
 
 .estado-vazio i {
     font-size: 29px;
-    color: #0b4a7d;
+    color: #024873;
     margin-bottom: 10px;
 }
 
 .estado-vazio h3 {
-    color: #0b4a7d;
+    color: #024873;
     font-size: 18px;
     font-weight: 600;
     margin-bottom: 5px;
@@ -623,7 +623,7 @@ html::-webkit-scrollbar {
 .modal-title {
     font-size: 22px;
     font-weight: 700;
-    color: #172b4d;
+    color: #024873;
 }
 
 .modal-subtitulo {
@@ -654,8 +654,8 @@ html::-webkit-scrollbar {
 }
 
 .modal-body .form-control:focus {
-    border-color: #244b7a;
-    box-shadow: 0 0 0 3px rgba(36, 75, 122, 0.10);
+    border-color: #E87A24;
+    box-shadow: 0 0 0 3px rgba(232, 122, 36, 0.12);
 }
 
 .modal-footer {
@@ -684,13 +684,13 @@ html::-webkit-scrollbar {
 }
 
 .modal-footer .btn-salvar {
-    background: #173b65;
+    background: #024873;
     color: white;
     border: none;
 }
 
 .modal-footer .btn-salvar:hover {
-    background: #102c4e;
+    background: #02385a;
 }
 
 .modal-backdrop.show {
@@ -710,7 +710,7 @@ html::-webkit-scrollbar {
     justify-content: flex-end;
     padding: 0 25px;
     background: #fff;
-    border-bottom: 4px solid #174b78;
+    border-bottom: 4px solid #024873;
     border-radius: 0 0 6px 6px;
     box-sizing: border-box;
 }
@@ -731,8 +731,8 @@ html::-webkit-scrollbar {
 }
 
 body.modo-escuro .barra-superior {
-    background: #1d2635;
-    border-bottom-color: #4d8dc4;
+    background: #1e1e1e;
+    border-bottom-color: #38bdf8;
 }
 
 
@@ -745,13 +745,13 @@ body.modo-escuro .barra-superior {
     justify-content: space-between;
     align-items: center;
     padding: 16px 40px;
-    border-bottom: 4px solid #0d3b66;
+    border-bottom: 4px solid #024873;
 }
 
 .logo {
     font-size: 1.25rem;
     font-weight: 800;
-    color: #0d3b66;
+    color: #024873;
     letter-spacing: 0.5px;
 }
 
@@ -805,7 +805,7 @@ body.modo-escuro .barra-superior {
 }
 
 .theme-toggle input:checked + .slider {
-    background-color: #0d3b66;
+    background-color: #024873;
 }
 
 .theme-toggle input:checked + .slider::before {
@@ -818,7 +818,7 @@ body.modo-escuro .barra-superior {
 
 /* Botão de Usuário (MARIANA) */
 .user-button {
-    background-color: #0d3b66;
+    background-color: #024873;
     color: #ffffff;
     border: none;
     padding: 8px 16px;
@@ -832,7 +832,7 @@ body.modo-escuro .barra-superior {
 }
 
 .user-button:hover {
-    background-color: #0a2e52;
+    background-color: #02385a;
 }
 
 .arrow {
@@ -849,7 +849,7 @@ body.modo-escuro .barra-superior {
 /* Botão Voltar */
 .btn-back {
     display: inline-block;
-    background-color: #0d3b66;
+    background-color: #024873;
     color: #ffffff;
     text-decoration: none;
     font-weight: 700;
@@ -861,7 +861,7 @@ body.modo-escuro .barra-superior {
 }
 
 .btn-back:hover {
-    background-color: #0a2e52;
+    background-color: #02385a;
 }
 
 /* Título */
@@ -939,6 +939,15 @@ body.modo-escuro .barra-superior {
 }
 
 @media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .content-container {
+        margin: 24px 0;
+        padding: 0 20px;
+    }
+
     .conteudo-coord {
         margin-left: 0;
         width: 100%;
@@ -992,6 +1001,21 @@ body.modo-escuro .barra-superior {
 }
 
 @media (max-width: 576px) {
+    .navbar {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .content-container {
+        padding: 0 16px;
+    }
+
+    .page-title {
+        font-size: 1.4rem;
+        margin-bottom: 24px;
+    }
+
     .modal-dialog {
         margin: 12px;
     }
@@ -1133,7 +1157,9 @@ body.modo-escuro .barra-superior {
 body.escuro .page-header h1,
 body.modo-escuro .page-header h1,
 body.escuro .secao-titulo h2,
-body.modo-escuro .secao-titulo h2 {
+body.modo-escuro .secao-titulo h2,
+body.escuro .page-title,
+body.modo-escuro .page-title {
     color: #ffffff;
 }
 
