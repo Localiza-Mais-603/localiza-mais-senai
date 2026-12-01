@@ -10,7 +10,7 @@
     background: #024873;
     font-family: "Chakra Petch", sans-serif !important;
     box-shadow: 3px 0 12px rgba(0,0,0,0.12);
-    z-index: 1000; /* Fica atrás de todos os modais (1050+) */
+    z-index: 1000;
     transition: transform 0.3s ease;
 }
 
@@ -35,7 +35,7 @@
 }
 
 .menu-coord__brand h1 span {
-    color: #F28705;
+    color: #E87A24;
 }
 
 .menu-coord__brand p {
@@ -97,7 +97,7 @@
 }
 
 .menu-coord__link.ativo {
-    background: #F28705;
+    background: #E87A24;
     color: #fff;
     box-shadow: 0 3px 8px rgba(0,0,0,0.15);
 }
@@ -132,39 +132,35 @@
    RESPONSIVIDADE (MOBILE & TABLETS)
    ========================================================================== */
 @media (max-width: 767px) {
-    /* Esconde a sidebar fora do ecrã por padrão */
     .menu-coord {
         transform: translateX(-100%);
         width: 260px;
         z-index: 1050;
     }
 
-    /* Mostra quando a classe .aberto for adicionada pelo JS */
     .menu-coord.aberto {
         transform: translateX(0);
     }
 
-    /* Botão hambúrguer no canto superior esquerdo */
     .btn-menu-mobile {
         display: flex;
         align-items: center;
         justify-content: center;
         position: fixed;
-        top: 14px;
-        left: 14px;
-        width: 42px;
-        height: 42px;
+        top: 20px; /* Centralizado verticalmente na barra de 78px */
+        left: 16px;
+        width: 38px;
+        height: 38px;
         background-color: #024873;
         color: #ffffff;
         border: none;
         border-radius: 6px;
-        font-size: 1.2rem;
+        font-size: 1.1rem;
         cursor: pointer;
-        z-index: 1030;
+        z-index: 1040; /* Maior que a barra superior */
         box-shadow: 0 2px 6px rgba(0,0,0,0.2);
     }
 
-    /* Botão X dentro do menu */
     .btn-fechar-mobile {
         display: block;
         background: transparent;
@@ -174,7 +170,6 @@
         cursor: pointer;
     }
 
-    /* Fundo escuro atrás do menu aberto */
     .menu-overlay {
         display: none;
         position: fixed;
@@ -187,20 +182,9 @@
         display: block;
     }
 
-    /* Libera a largura total para o conteúdo e cabeçalho */
     .pagina-coordenacao main,
     .pagina-coordenacao header {
         margin-left: 0;
         width: 100%;
     }
-
 }
-
-
-.btn-menu-mobile {
-        top: 16px;
-        left: 10px;
-        width: 34px;
-        height: 34px;
-        font-size: 1rem;
-    }

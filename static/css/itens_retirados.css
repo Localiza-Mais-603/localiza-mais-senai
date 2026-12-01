@@ -8,7 +8,7 @@
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   background-color: #ffffff;
-  color: #0d3b66;
+  color: #024873;
   min-height: 100vh;
 }
 
@@ -18,7 +18,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 16px 40px;
-  border-bottom: 4px solid #0d3b66;
+  border-bottom: 4px solid #024873;
 }
 
 /* Esconder barra de rolagem */
@@ -33,7 +33,7 @@ html::-webkit-scrollbar {
 .logo {
   font-size: 1.25rem;
   font-weight: 800;
-  color: #0d3b66;
+  color: #024873;
   letter-spacing: 0.5px;
 }
 
@@ -87,7 +87,7 @@ html::-webkit-scrollbar {
 }
 
 .theme-toggle input:checked + .slider {
-  background-color: #0d3b66;
+  background-color: #024873;
 }
 
 .theme-toggle input:checked + .slider::before {
@@ -100,7 +100,7 @@ html::-webkit-scrollbar {
 
 /* Botão de Usuário (MARIANA) */
 .user-button {
-  background-color: #0d3b66;
+  background-color: #024873;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
@@ -114,7 +114,7 @@ html::-webkit-scrollbar {
 }
 
 .user-button:hover {
-  background-color: #0a2e52;
+  background-color: #02385a;
 }
 
 .arrow {
@@ -131,7 +131,7 @@ html::-webkit-scrollbar {
 /* Botão Voltar */
 .btn-back {
   display: inline-block;
-  background-color: #0d3b66;
+  background-color: #024873;
   color: #ffffff;
   text-decoration: none;
   font-weight: 700;
@@ -143,14 +143,14 @@ html::-webkit-scrollbar {
 }
 
 .btn-back:hover {
-  background-color: #0a2e52;
+  background-color: #02385a;
 }
 
 /* Título */
 .page-title {
   font-size: 1.8rem;
   font-weight: 500;
-  color: #000000;
+  color: #333333;
   letter-spacing: 0.5px;
   margin-bottom: 40px;
   text-align: left;
@@ -203,4 +203,86 @@ html::-webkit-scrollbar {
     background-color: #c52e30 !important;
     transform: translateY(-1px);
     box-shadow: 0 3px 8px rgba(224, 60, 62, 0.28);
+}
+
+/* =========================================
+   MODO ESCURO (CORES UNIFICADAS)
+========================================= */
+
+body.escuro {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.escuro .navbar {
+    background-color: #1e1e1e;
+    border-bottom-color: #38bdf8;
+}
+
+body.escuro .logo {
+    color: #38bdf8;
+}
+
+body.escuro .page-title {
+    color: #ffffff;
+}
+
+body.escuro .empty-message {
+    color: #aaaaaa;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .content-container {
+        margin: 24px 0;
+        padding: 0 20px;
+    }
+
+    .page-title {
+        font-size: 1.5rem;
+        margin-bottom: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .user-menu {
+        gap: 12px;
+    }
+
+    .user-button {
+        padding: 7px 12px;
+        font-size: 0.75rem;
+    }
+
+    .content-container {
+        margin: 20px 0;
+        padding: 0 16px;
+    }
+
+    .page-title {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+    }
+
+    .itens-card .card-botoes-acao {
+        padding: 0 12px 12px !important;
+    }
+
+    .itens-card .card-botoes-acao .btn-excluir-card {
+        font-size: 0.78rem !important;
+        min-height: 36px !important;
+    }
 }

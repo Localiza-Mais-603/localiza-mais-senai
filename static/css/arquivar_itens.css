@@ -85,7 +85,6 @@ html::-webkit-scrollbar {
 }
 
 @media (max-width: 340px) {
-    /* Em telas extremamente pequenas, empilha os botões para evitar cortes */
     .itens-card .card-botoes-acao {
         grid-template-columns: 1fr !important;
     }
