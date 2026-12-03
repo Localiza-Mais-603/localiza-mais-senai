@@ -21,13 +21,19 @@
 <body class="{% if session.get('perfil') == 'coordenacao' %}pagina-coordenacao{% endif %}">
 
     <!-- CABEÇALHO -->
+    <body class="{% if session.get('perfil') == 'coordenacao' %}pagina-coordenacao{% endif %}">
+
+    <!-- SIDEBAR -->
+    
+
     <header>
         <nav class="navbar transparente-header">
-
-            
-
             <div class="itens-central">
+                <button class="btn-menu-mobile" id="btnMenuMobile" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
+                <!-- Switch do Modo Escuro -->
                 <div class="form-check form-check-inline switch-group">
                     <input class="form-check-input" type="checkbox" id="switch-dark-mode" onchange="AlterarTema()">
                     <label class="form-check-label" for="switch-dark-mode">
@@ -41,6 +47,7 @@
                     </label>
                 </div>
 
+                <!-- Perfil do Utilizador (Mantido no canto superior direito) -->
                 {% if usuario %}
                 <div class="dropdown">
                     <button class="botao-formulario dropdown-toggle" type="button" id="dropdownMenuPerfil"

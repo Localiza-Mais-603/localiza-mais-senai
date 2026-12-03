@@ -1282,21 +1282,184 @@ body.escuro .empty-state-card p {
   color: #94a3b8 !important;
 }
 
-/* RESPONSIVIDADE */
+/* ==========================================
+   AJUSTE DO BOTÃO HAMBÚRGUER NO HEADER (MOBILE)
+   ========================================== */
+
+
+/* ==========================================
+   HEADER RESPONSIVO
+   ========================================== */
+
 @media (max-width: 768px) {
-  .lp-cards-grid {
-    grid-template-columns: 1fr;
-  }
 
-  .navbar {
-    padding: 12px 16px;
-    gap: 10px;
-  }
+    /* HEADER: TODOS OS ELEMENTOS NA MESMA LINHA */
+    body.pagina-coordenacao .navbar {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 8px !important;
+        width: 100%;
+        padding: 10px 8px !important;
+        min-width: 0;
+    }
 
-  .perfil-nome {
-    max-width: 110px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
+    /* BOTÃO HAMBÚRGUER */
+    .btn-menu-mobile {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 36px;
+        width: 36px;
+        height: 38px;
+        padding: 0;
+        background-color: #024873;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1.1rem;
+        cursor: pointer;
+    }
+
+    /* BOTÃO CADASTRAR */
+    body.pagina-coordenacao #btnAbrirCadastrar {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        flex: 0 1 auto;
+        width: auto !important;
+        min-width: 0;
+        height: 42px;
+        padding: 6px 9px !important;
+        font-size: 0.68rem !important;
+        line-height: 1.2;
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* GRUPO DOS ELEMENTOS DA DIREITA */
+    .itens-central {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        flex: 1 1 auto;
+        min-width: 0;
+        width: auto;
+        margin-left: auto !important;
+        gap: 8px;
+    }
+
+    /* MODO ESCURO */
+    .switch-group {
+        flex: 0 0 auto;
+    }
+
+    .switch-darkmode {
+        width: 54px;
+        height: 30px;
+    }
+
+    /* PERFIL */
+    .itens-central .dropdown {
+        flex: 0 0 auto;
+        min-width: 0;
+    }
+
+    .btn-perfil-pill {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 46px;
+        min-width: 46px;
+        height: 40px;
+        padding: 4px !important;
+        gap: 0;
+    }
+
+    /* Esconde somente o nome */
+    .perfil-nome {
+        display: none !important;
+    }
+
+    .perfil-avatar {
+        width: 28px;
+        height: 28px;
+    }
+
+}
+
+/* TELAS MUITO PEQUENAS */
+@media (max-width: 360px) {
+
+    body.pagina-coordenacao .navbar {
+        gap: 5px !important;
+        padding: 8px 5px !important;
+    }
+
+    body.pagina-coordenacao #btnAbrirCadastrar {
+        font-size: 0.62rem !important;
+        padding: 5px 6px !important;
+    }
+
+    .itens-central {
+        gap: 5px;
+    }
+
+    .switch-darkmode {
+        width: 50px;
+    }
+
+    .btn-menu-mobile {
+        flex-basis: 34px;
+        width: 34px;
+    }
+
+    .btn-perfil-pill {
+        width: 42px;
+        min-width: 42px;
+    }
+
+    
+
+
+@media (max-width: 768px) {
+
+    /* Impede o hambúrguer de ficar por cima do cadastro */
+    body.pagina-coordenacao .btn-menu-mobile {
+        position: static !important;
+        transform: none !important;
+        flex: 0 0 36px !important;
+        width: 36px !important;
+        height: 36px !important;
+        margin: 0 !important;
+        z-index: 2;
+    }
+
+    /* Botão cadastrar menor */
+    body.pagina-coordenacao #btnAbrirCadastrar {
+        position: static !important;
+        flex: 0 0 68px !important;
+        width: 68px !important;
+        min-width: 68px !important;
+        height: 36px !important;
+        padding: 3px !important;
+        margin: 0 !important;
+        font-size: 0.60rem !important;
+        line-height: 1.1 !important;
+        white-space: normal !important;
+        text-align: center !important;
+    }
+
+    /* Espaçamento entre os botões */
+    body.pagina-coordenacao .navbar {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        gap: 8px !important;
+    }
+
+    
+}
+
 }

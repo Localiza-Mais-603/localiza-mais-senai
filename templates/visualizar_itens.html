@@ -23,9 +23,17 @@
 
 <body class="{% if session.get('perfil') == 'coordenacao' %}pagina-coordenacao{% endif %}">
 
-    <!-- CABEÇALHO -->
+   <!-- CABEÇALHO -->
     <header>
         <nav class="navbar transparente-header">
+            
+            <!-- Botão Hambúrguer (aparece apenas para coordenação no mobile) -->
+            {% if session.get('perfil') == 'coordenacao' %}
+            <button class="btn-menu-mobile" id="btnMenuMobile" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            {% endif %}
+
             {% if session.get('perfil') == 'aluno' %}
             <div class="container-fluido">
                 <a href="{{ url_for('visualizar_itens') }}" class="brand-logo" aria-label="Localiza+ Página inicial">
@@ -36,9 +44,7 @@
                             <circle cx="12" cy="10" r="3" />
                         </svg>
                     </span>
-                    {% if session.get('perfil') == 'aluno' %}
                     <h1 class="brand-logo-text">Localiza<span class="brand-logo-plus">+</span></h1>
-                    {% endif %}
                 </a>
             </div>
             {% endif %}
@@ -48,7 +54,7 @@
             {% endif %}
 
             <div class="itens-central">
-                <!-- 1. MODO DARK (À ESQUERDA) -->
+                <!-- 1. MODO DARK -->
                 <div class="form-check form-check-inline switch-group">
                     <input class="form-check-input" type="checkbox" id="switch-dark-mode" onchange="AlterarTema()">
                     <label class="form-check-label" for="switch-dark-mode">
@@ -62,7 +68,7 @@
                     </label>
                 </div>
 
-                <!-- 2. BOTÃO HISTÓRICO QUADRADO AO LADO DO PERFIL -->
+                <!-- 2. BOTÃO HISTÓRICO -->
                 {% if session.get('perfil') == 'aluno' %}
                 <a href="{{ url_for('meu_historico') }}" class="btn-historico-pill" title="Ver meu histórico">
                     <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
@@ -70,7 +76,7 @@
                 </a>
                 {% endif %}
 
-                <!-- 3. PERFIL QUADRADO (SOMENTE NOME, E-MAIL E SAIR PARA ALUNO) -->
+                <!-- 3. PERFIL DO UTILIZADOR -->
                 {% if usuario %}
                 <div class="dropdown">
                     <button class="btn-perfil-pill dropdown-toggle" type="button" id="dropdownMenuPerfil"
@@ -95,13 +101,9 @@
                             <p class="mb-0 fw-bold">{{ usuario.nome }}</p>
                             <small class="text-muted">{{ usuario.email }}</small>
                         </li>
-
                         <li>
                             <hr class="dropdown-divider">
                         </li>
-
-                       
-
                         <li>
                             <a class="dropdown-item text-danger fw-bold" href="#" id="btnLogout">Sair</a>
                         </li>
