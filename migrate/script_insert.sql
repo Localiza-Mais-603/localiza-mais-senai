@@ -4,9 +4,9 @@
 -- =============================================
 
 INSERT IGNORE INTO coordenador (cpf, nome, email, senha) VALUES
-('23465478921', 'Coordenação Exemplo 1', 'coordenacao1@senai.br', 'senha-ficticia-sem-login'),
-('34567890122', 'Coordenação Exemplo 2', 'coordenacao2@senai.br', 'senha-ficticia-sem-login'),
-('45678901233', 'Coordenação Exemplo 3', 'coordenacao3@senai.br', 'senha-ficticia-sem-login');
+('23465478921', 'Analista 1', 'coordenacao1@senai.br', 'Coord1@123'),
+('34567890122', 'Analista 2', 'coordenacao2@senai.br', 'Coord2@123'),
+('45678901233', 'Analista 3', 'coordenacao3@senai.br', 'Coord3@123');
 
 SET @cpf1 = '23465478921';
 SET @cpf2 = '34567890122';
@@ -40,11 +40,11 @@ WHERE NOT EXISTS (SELECT 1 FROM categoria c WHERE c.nome = t.nome);
 -- =============================================
 
 INSERT IGNORE INTO usuarios (email, cpf, nome, curso, senha) VALUES
-('lucas.ferreira@aluno.senai.br', '51234567890', 'Lucas Ferreira', 'Desenvolvimento de Sistemas', 'senha-ficticia-sem-login'),
-('ana.beatriz@aluno.senai.br', '62345678901', 'Ana Beatriz Souza', 'Eletroeletrônica', 'senha-ficticia-sem-login'),
-('rafael.mendes@aluno.senai.br', '73456789012', 'Rafael Mendes', 'Mecânica', 'senha-ficticia-sem-login'),
-('camila.oliveira@aluno.senai.br', '84567890123', 'Camila Oliveira', 'Logística', 'senha-ficticia-sem-login'),
-('gabriela.p.silva10@aluno.senai.br', '95678901234', 'Gabriela Silva', 'Administração', 'senha-ficticia-sem-login');
+('lucas.ferreira@aluno.senai.br', '51234567890', 'Lucas Ferreira', 'Desenvolvimento de Sistemas', 'Lucas@123'),
+('ana.beatriz@aluno.senai.br', '62345678901', 'Ana Beatriz Souza', 'Eletroeletrônica', 'Ana@123'),
+('rafael.mendes@aluno.senai.br', '73456789012', 'Rafael Mendes', 'Mecânica', 'Rafael@123'),
+('camila.oliveira@aluno.senai.br', '84567890123', 'Camila Oliveira', 'Logística', 'Camila@123'),
+('gabriela.p.silva10@aluno.senai.br', '95678901234', 'Gabriela Silva', 'Administração', 'Gabi@123');
 
 
 -- =============================================
